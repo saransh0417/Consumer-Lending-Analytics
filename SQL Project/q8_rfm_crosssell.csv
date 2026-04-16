@@ -1,0 +1,5 @@
+segment,borrowers,avg_repaid_amt,avg_emis,avg_recency_days
+Champions (cross-sell priority),105,134408.0,16.9,12.6
+At-risk of dormancy,576,87856.0,11.9,54.1
+Loyal (upsell tenure/ticket),346,73374.0,13.1,16.1
+Mid-tier (nurture),415,29868.0,4.1,12.6

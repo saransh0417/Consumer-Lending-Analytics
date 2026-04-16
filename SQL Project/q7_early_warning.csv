@@ -1,0 +1,3 @@
+early_behavior,loans,eventual_npas,npa_rate_pct
+Delay in first 3 EMIs,772,52,6.74
+Clean first 3 EMIs,1579,30,1.9

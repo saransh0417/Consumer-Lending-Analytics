@@ -1,0 +1,6 @@
+channel,loans,avg_ticket,avg_interest_rate,npa_loans,npa_rate_pct,early_delinq_pct
+performance_marketing,317,141056.0,16.34,20,6.31,45.11
+paid_social,185,155266.0,15.93,11,5.95,47.57
+affiliate,25,127851.0,15.33,1,4.0,44.0
+referral,663,150134.0,16.78,25,3.77,48.27
+organic,997,160219.0,16.77,25,2.51,51.05
